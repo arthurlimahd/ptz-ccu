@@ -1,0 +1,29 @@
+# Junta as partes do instalador anexadas ao rascunho da versão e confere com o aviso assinado.
+name: Montar instalador
+on:
+  workflow_dispatch:
+    inputs:
+      versao:
+        description: Etiqueta da versão, como v0.7.0
+        required: true
+permissions:
+  contents: write
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ inputs.versao }}
+    steps:
+      - name: Juntar, conferir e anexar
+        run: |
+          set -euo pipefail
+          gh release download "$TAG" -p 'instalador.parte*' -p ptz-ccu.json
+          jq -r .data ptz-ccu.json | base64 -d > aviso.json
+          nome=$(jq -r .file aviso.json)
+          [[ "$nome" =~ ^PTZ-CCU-Setup-[0-9.]+\.exe$ ]]
+          cat instalador.parte* > "$nome"
+          echo "$(jq -r .sha256 aviso.json | tr A-F a-f)  $nome" | sha256sum -c -
+          gh release upload "$TAG" "$nome"
+          for p in instalador.parte*; do gh release delete-asset "$TAG" "$p" --yes; done
