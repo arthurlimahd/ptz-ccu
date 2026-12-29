@@ -6,6 +6,10 @@ Controle de câmeras PTZ pela rede, para Windows. Até 10 câmeras, com ajuste d
 
 ![CCU GERAL](ccu-geral.png)
 
+## Por que existe
+
+O PTZ-CCU nasceu da rotina de eventos e transmissões ao vivo. Com várias câmeras PTZ, é preciso mover, acertar a cor e igualar a imagem de todas em pouco tempo, e muitas vezes cada marca tem o seu próprio controle. A ideia foi juntar tudo numa tela só e deixar o programa gratuito, para ajudar também quem usa câmeras PTZ no dia a dia.
+
 ## O que faz
 
 - **PTZ**: joystick, zoom, foco, presets, íris, gain, shutter e branco em Kelvin de cada câmera.
@@ -40,3 +44,9 @@ Em **CONEXÕES > ATUALIZAÇÃO**, clique em **Verificar atualização** e depois
 ## Licença
 
 Uso gratuito. O programa é fornecido como está, sem garantia. O código-fonte não está nesta página. As licenças dos componentes de terceiros ficam na pasta `app\licencas` da instalação.
+
+## Quem fez
+
+Arthur Lima, engenharia de eventos e transmissões ao vivo. Instagram: [@arthurlimahd](https://www.instagram.com/arthurlimahd)
+
+Dúvidas, defeitos e sugestões: abra uma [issue](../../issues) e diga a marca e o modelo da câmera.
