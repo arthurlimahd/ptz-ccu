@@ -14,7 +14,7 @@ O PTZ-CCU nasceu da rotina de eventos e transmissões ao vivo. Com várias câme
 
 - **PTZ**: joystick, zoom, foco, presets, íris, gain, shutter e branco em Kelvin de cada câmera.
 - **MASTER PTZ**: ajusta várias câmeras juntas e confere se todas chegaram ao mesmo valor.
-- **AUTO-TRACKING**: segue a pessoa ou o objeto escolhido. Roda no próprio computador, sem internet e sem placa de vídeo dedicada.
+- **AUTO-TRACKING**: segue a pessoa ou o objeto escolhido, ou enquadra um grupo. Roda no próprio computador, sem internet e sem placa de vídeo dedicada.
 - **CCU GERAL**: todas as câmeras lado a lado, com roda de cor, íris e zoom.
 - **Tablet**: controle pelo navegador na rede local, com PIN.
 - **Tally do ATEM**: mostra qual câmera está no ar. Precisa do ATEM Software Control instalado.
