@@ -23,6 +23,22 @@ O PTZ-CCU nasceu da rotina de eventos e transmissões ao vivo. Com várias câme
 
 As imagens foram feitas com câmeras simuladas.
 
+## Integração com o ATEM e o painel físico da Blackmagic
+
+O PTZ-CCU faz a ponte entre a câmera PTZ e o controle de câmeras do ATEM. Com ela ligada, a PTZ pode ser ajustada pela página de câmeras do **ATEM Software Control** e por um **painel físico de câmera da Blackmagic** ligado ao mesmo switcher. O caminho inverso também vale: o que você muda no PTZ-CCU aparece no ATEM.
+
+1. Em **CONEXÕES**, conecte o ATEM e escolha a **Entrada no ATEM** de cada câmera.
+2. Ligue **Controle de câmera do ATEM ajusta as câmeras deste programa**. Essa opção vem desligada.
+3. No ATEM ou no painel, escolha essa mesma entrada e ajuste.
+
+**O que passa:** íris, gain, shutter, Kelvin, tint, branco automático, ND, preto geral, ganho de cor vermelho e azul, contraste, saturação, matiz e foco automático.
+
+**O que não passa:** gamma e preto por cor, movimento, zoom, gravação e nitidez. O programa também nunca faz cortes no ATEM.
+
+**Depende do modelo da câmera:** só funciona o que ela aceita pela rede. Uma câmera que não oferece íris ou Kelvin, por exemplo, não passa a ter esse ajuste no painel.
+
+O computador com o PTZ-CCU precisa ficar ligado e com o programa aberto, com o ATEM Software Control instalado. Esta integração foi testada só com um ATEM simulado. Se você testar com um switcher e um painel reais, conte o resultado em uma [issue](../../issues).
+
 ## Câmeras
 
 Funciona por **VISCA IP** (NEOiD, Telycam e outras marcas) e **ONVIF**. Só aparece na tela o que a câmera aceita.
@@ -44,6 +60,12 @@ Em **CONEXÕES > ATUALIZAÇÃO**, clique em **Verificar atualização** e depois
 ## Licença
 
 Uso gratuito. O programa é fornecido como está, sem garantia. O código-fonte não está nesta página. As licenças dos componentes de terceiros ficam na pasta `app\licencas` da instalação.
+
+## Inspiração e marcas
+
+A tela CCU GERAL foi inspirada no controle de câmeras do ATEM Software Control, da Blackmagic Design: uma coluna por câmera, a roda de cor com Lift, Gamma e Gain, o controle de íris e preto no centro, e a cor do tally em cada câmera. A escolha foi de propósito, para quem já opera um ATEM se sentir em casa. Os controles foram programados do zero e adaptados ao que as câmeras PTZ aceitam.
+
+O PTZ-CCU é um projeto independente, sem vínculo, patrocínio ou aprovação da Blackmagic Design. Blackmagic Design e ATEM são marcas da Blackmagic Design Pty. Ltd. As demais marcas citadas pertencem aos seus donos.
 
 ## Quem fez
 
